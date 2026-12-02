@@ -15,7 +15,7 @@ jobs:
     - name: Checkout Action
       uses: actions/checkout@v1
     - name: Rubocop Linter Action
-      uses: andrewmcodes/rubocop-linter-action@v3.2.0
+      uses: andrewmcodes/rubocop-linter-action@00583250806f1e38340b53ca6a906cacc9850472 # v3.2.0
       with:
         action_config_path: '.github/config/rubocop_linter_action.yml'
       env:
